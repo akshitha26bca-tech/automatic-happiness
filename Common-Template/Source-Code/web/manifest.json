@@ -1,0 +1,11 @@
+{
+  "name": "Health Record Locker",
+  "short_name": "HealthLocker",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F4F8F8",
+  "theme_color": "#0F766E",
+  "description": "Offline-first local directory for organizing, searching, and categorizing health records.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
